@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Tasks Manually — Learn Spanish — 1% Better</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#4F46E5',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2DFFF',
+        'on-primary-container': '#1D00A5',
+        'soft-green': '#22C55E',
+        'on-soft-green': '#002109',
+        'success': '#006E2F',
+        'on-success': '#FFFFFF',
+        'success-container': '#C5FFC9',
+        'on-success-container': '#003915',
+        'surface': '#F8FAFC',
+        'on-surface': '#0B1C30',
+        'surface-container': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'on-surface-variant': '#38485D',
+        'outline': '#68788F',
+        'outline-variant': '#E3E0F4',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[430px] mx-auto bg-surface flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Top Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Go back" class="inline-flex items-center justify-center w-11 h-11 shrink-0 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </button>
+
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary-container/55 text-on-primary-container">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Manual</span>
+        </span>
+      </div>
+
+      <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Add tasks for Learn Spanish</h1>
+    </header>
+
+    <!-- Task Input Cards & Settings -->
+    <main class="flex-1 px-page-margin pb-gutter-lg flex flex-col gap-gutter-md">
+      <div id="task-list" class="flex flex-col gap-gutter-md">
+        <!-- Task 1 Card -->
+        <article class="w-full bg-surface-container rounded-lg p-gutter-md shadow-[0_4px_20px_-2px_rgba(11,28,48,0.06)] flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-2">
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary-container/60 text-on-primary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">1</span>
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Task 1</span>
+            </span>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="task-1-title" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Task title</label>
+            <input id="task-1-title" type="text" value="Practice 20 vocabulary flashcards" placeholder="e.g., Practice 20 vocabulary flashcards" class="w-full rounded-md border border-outline-variant bg-surface text-on-surface font-body text-body-md px-3.5 py-2.5 focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="task-1-duration" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Duration</label>
+            <select id="task-1-duration" class="w-full rounded-md border border-outline-variant bg-surface text-on-surface font-body text-body-md px-3.5 py-2.5 focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+              <option value="15">15 min</option>
+              <option value="30" selected>30 min</option>
+              <option value="60">60 min</option>
+            </select>
+          </div>
+        </article>
+
+        <!-- Task 2 Card -->
+        <article class="w-full bg-surface-container rounded-lg p-gutter-md shadow-[0_4px_20px_-2px_rgba(11,28,48,0.06)] flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-2">
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary-container/60 text-on-primary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Task 2</span>
+            </span>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="task-2-title" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Task title</label>
+            <input id="task-2-title" type="text" placeholder="e.g., Listen to a beginner podcast" class="w-full rounded-md border border-outline-variant bg-surface text-on-surface font-body text-body-md px-3.5 py-2.5 focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="task-2-duration" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Duration</label>
+            <select id="task-2-duration" class="w-full rounded-md border border-outline-variant bg-surface text-on-surface font-body text-body-md px-3.5 py-2.5 focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+              <option value="15">15 min</option>
+              <option value="30" selected>30 min</option>
+              <option value="60">60 min</option>
+            </select>
+          </div>
+        </article>
+      </div>
+
+      <!-- Dashed Add Task Button -->
+      <button id="add-task-btn" type="button" class="w-full min-h-[52px] px-4 py-3 rounded-lg border-2 border-dashed border-primary/50 bg-surface-container/60 text-primary hover:bg-primary-container/25 active:scale-[0.99] flex items-center justify-center gap-2 transition-colors duration-state-change ease-state-change cursor-pointer">
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">+ Add next task</span>
+      </button>
+
+      <!-- Auto-schedule Toggle Card -->
+      <div class="w-full bg-surface-container rounded-lg p-gutter-md shadow-[0_4px_20px_-2px_rgba(11,28,48,0.06)] flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-3 min-w-0">
+          <span class="inline-flex items-center justify-center w-9 h-9 shrink-0 rounded-md bg-success-container/70 text-success">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+          </span>
+          <span id="auto-schedule-label" class="font-title text-title-md text-on-surface text-pretty" data-design-text-token="title-md">Auto-schedule across my selected days</span>
+        </div>
+
+        <button id="auto-schedule-switch" type="button" role="switch" aria-checked="true" aria-labelledby="auto-schedule-label" class="relative inline-flex h-7 w-12 shrink-0 items-center rounded-full bg-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 cursor-pointer">
+          <span data-switch-thumb class="inline-block h-5 w-5 translate-x-6 rounded-full bg-surface-container shadow-sm transition-transform duration-state-change ease-state-change"></span>
+        </button>
+      </div>
+    </main>
+
+    <!-- Bottom Action -->
+    <footer class="sticky bottom-0 z-20 w-full bg-surface border-t border-outline-variant/70 px-page-margin py-gutter-md">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center min-h-[52px] px-6 py-3.5 rounded-lg bg-primary text-on-primary shadow-[0_8px_20px_-4px_rgba(79,70,229,0.35)] hover:opacity-95 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-transform transition-opacity duration-state-change ease-state-change cursor-pointer">
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Save tasks</span>
+      </button>
+    </footer>
+  </div>
+
+  <script>
+    var taskCount = 2;
+    var taskList = document.getElementById('task-list');
+    var addTaskBtn = document.getElementById('add-task-btn');
+
+    addTaskBtn.addEventListener('click', function () {
+      taskCount += 1;
+      var card = document.createElement('article');
+      card.className = 'w-full bg-surface-container rounded-lg p-gutter-md shadow-[0_4px_20px_-2px_rgba(11,28,48,0.06)] flex flex-col gap-3';
+      card.innerHTML =
+        '<div class="flex items-center justify-between gap-2">' +
+          '<span class="inline-flex items-center gap-2">' +
+            '<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary-container/60 text-on-primary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">' + taskCount + '</span>' +
+            '<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Task ' + taskCount + '</span>' +
+          '</span>' +
+        '</div>' +
+        '<div class="flex flex-col gap-1.5">' +
+          '<label for="task-' + taskCount + '-title" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Task title</label>' +
+          '<input id="task-' + taskCount + '-title" type="text" placeholder="Enter task title" class="w-full rounded-md border border-outline-variant bg-surface text-on-surface font-body text-body-md px-3.5 py-2.5 focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">' +
+        '</div>' +
+        '<div class="flex flex-col gap-1.5">' +
+          '<label for="task-' + taskCount + '-duration" class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Duration</label>' +
+          '<select id="task-' + taskCount + '-duration" class="w-full rounded-md border border-outline-variant bg-surface text-on-surface font-body text-body-md px-3.5 py-2.5 focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">' +
+            '<option value="15">15 min</option>' +
+            '<option value="30" selected>30 min</option>' +
+            '<option value="60">60 min</option>' +
+          '</select>' +
+        '</div>';
+      taskList.appendChild(card);
+    });
+
+    var switchBtn = document.getElementById('auto-schedule-switch');
+    var switchThumb = switchBtn.querySelector('[data-switch-thumb]');
+    switchBtn.addEventListener('click', function () {
+      var checked = switchBtn.getAttribute('aria-checked') === 'true';
+      var next = !checked;
+      switchBtn.setAttribute('aria-checked', String(next));
+      if (next) {
+        switchBtn.classList.remove('bg-outline-variant');
+        switchBtn.classList.add('bg-primary');
+        switchThumb.classList.remove('translate-x-1');
+        switchThumb.classList.add('translate-x-6');
+      } else {
+        switchBtn.classList.remove('bg-primary');
+        switchBtn.classList.add('bg-outline-variant');
+        switchThumb.classList.remove('translate-x-6');
+        switchThumb.classList.add('translate-x-1');
+      }
+    });
+  </script>
+
+
+</body></html>

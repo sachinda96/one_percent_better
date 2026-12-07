@@ -1,0 +1,217 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onboarding — Step 3 — 1% Better</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#4F46E5',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2DFFF',
+        'on-primary-container': '#1D00A5',
+        'soft-green': '#22C55E',
+        'on-soft-green': '#002109',
+        'success': '#006E2F',
+        'on-success': '#FFFFFF',
+        'success-container': '#C5FFC9',
+        'on-success-container': '#003915',
+        'surface': '#F8FAFC',
+        'on-surface': '#0B1C30',
+        'surface-container': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'on-surface-variant': '#38485D',
+        'outline': '#68788F',
+        'outline-variant': '#E3E0F4',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <main class="min-h-[884px] w-full max-w-[430px] mx-auto px-page-margin py-gutter-lg flex flex-col justify-between gap-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Top Navigation & Progress -->
+    <div class="flex flex-col gap-gutter-lg">
+      <header class="flex items-center gap-gutter-md">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Go back" class="inline-flex items-center justify-center w-10 h-10 shrink-0 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </button>
+
+        <div role="progressbar" aria-valuenow="3" aria-valuemin="1" aria-valuemax="8" aria-label="Step 3 of 8" class="flex-1 h-1.5 rounded-full bg-surface-container-low overflow-hidden">
+          <div class="h-full w-[37.5%] rounded-full bg-soft-green transition-transform duration-surface-enter ease-surface-enter"></div>
+        </div>
+
+        <span class="font-label text-label-md text-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-md">3 / 8</span>
+      </header>
+
+      <!-- Question & Subtitle -->
+      <section class="flex flex-col gap-gutter-sm pt-gutter-xs">
+        <!-- COMPONENT: typography-display -->
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">What usually stops you from focusing on your goals?</h1>
+
+        <!-- COMPONENT: typography-body -->
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">Select all that apply</p>
+      </section>
+
+      <!-- Multi-Select Chip Cards -->
+      <section aria-label="Focus blockers" class="flex flex-wrap gap-3">
+        <button type="button" role="checkbox" aria-checked="true" data-chip-card class="inline-flex items-center gap-2.5 min-h-[48px] px-4 py-3 rounded-lg bg-primary-container/35 text-on-surface border-2 border-primary shadow-[0_4px_16px_-2px_rgba(79,70,229,0.12)] transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">smartphone</span>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Phone &amp; social media</span>
+          <span class="material-symbols-outlined text-[18px] text-primary ml-0.5" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true" data-check-icon>check_circle</span>
+        </button>
+
+        <button type="button" role="checkbox" aria-checked="false" data-chip-card class="inline-flex items-center gap-2.5 min-h-[48px] px-4 py-3 rounded-lg bg-surface-container text-on-surface border border-outline-variant shadow-[0_4px_20px_-2px_rgba(11,28,48,0.06)] hover:bg-surface-container-low transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">bedtime</span>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Tiredness</span>
+        </button>
+
+        <button type="button" role="checkbox" aria-checked="true" data-chip-card class="inline-flex items-center gap-2.5 min-h-[48px] px-4 py-3 rounded-lg bg-primary-container/35 text-on-surface border-2 border-primary shadow-[0_4px_16px_-2px_rgba(79,70,229,0.12)] transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">map</span>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">No clear plan</span>
+          <span class="material-symbols-outlined text-[18px] text-primary ml-0.5" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true" data-check-icon>check_circle</span>
+        </button>
+
+        <button type="button" role="checkbox" aria-checked="false" data-chip-card class="inline-flex items-center gap-2.5 min-h-[48px] px-4 py-3 rounded-lg bg-surface-container text-on-surface border border-outline-variant shadow-[0_4px_20px_-2px_rgba(11,28,48,0.06)] hover:bg-surface-container-low transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">hourglass_empty</span>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Procrastination</span>
+        </button>
+
+        <button type="button" role="checkbox" aria-checked="false" data-chip-card class="inline-flex items-center gap-2.5 min-h-[48px] px-4 py-3 rounded-lg bg-surface-container text-on-surface border border-outline-variant shadow-[0_4px_20px_-2px_rgba(11,28,48,0.06)] hover:bg-surface-container-low transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">group</span>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Family time</span>
+        </button>
+
+        <button type="button" role="checkbox" aria-checked="false" data-chip-card class="inline-flex items-center gap-2.5 min-h-[48px] px-4 py-3 rounded-lg bg-surface-container text-on-surface border border-outline-variant shadow-[0_4px_20px_-2px_rgba(11,28,48,0.06)] hover:bg-surface-container-low transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">work</span>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Work stress</span>
+        </button>
+
+        <button type="button" role="checkbox" aria-checked="false" data-chip-card class="inline-flex items-center gap-2.5 min-h-[48px] px-4 py-3 rounded-lg bg-surface-container text-on-surface border border-outline-variant shadow-[0_4px_20px_-2px_rgba(11,28,48,0.06)] hover:bg-surface-container-low transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">trending_down</span>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Lose motivation</span>
+        </button>
+      </section>
+    </div>
+
+    <!-- Bottom Actions -->
+    <footer class="w-full flex flex-col items-center gap-gutter-sm pt-gutter-md pb-gutter-xs">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center min-h-[52px] px-6 py-3.5 rounded-lg bg-primary text-on-primary shadow-[0_8px_20px_-4px_rgba(79,70,229,0.35)] hover:opacity-95 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-transform transition-opacity duration-state-change ease-state-change cursor-pointer">
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Continue</span>
+      </button>
+
+      <!-- COMPONENT: button-tertiary -->
+      <button data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="w-full inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-md text-primary hover:bg-primary-container/40 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change cursor-pointer">
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Skip</span>
+      </button>
+    </footer>
+  </main>
+
+  <script>
+    document.querySelectorAll('[data-chip-card]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var isSelected = btn.getAttribute('aria-checked') === 'true';
+        var next = !isSelected;
+        btn.setAttribute('aria-checked', String(next));
+
+        var leadIcon = btn.querySelector('.material-symbols-outlined');
+        var existingCheck = btn.querySelector('[data-check-icon]');
+
+        if (next) {
+          btn.className = 'inline-flex items-center gap-2.5 min-h-[48px] px-4 py-3 rounded-lg bg-primary-container/35 text-on-surface border-2 border-primary shadow-[0_4px_16px_-2px_rgba(79,70,229,0.12)] transition-colors duration-state-change ease-state-change cursor-pointer';
+          if (leadIcon) {
+            leadIcon.classList.remove('text-on-surface-variant');
+            leadIcon.classList.add('text-primary');
+          }
+          if (!existingCheck) {
+            var check = document.createElement('span');
+            check.className = 'material-symbols-outlined text-[18px] text-primary ml-0.5';
+            check.style.fontVariationSettings = "'FILL' 1";
+            check.setAttribute('aria-hidden', 'true');
+            check.setAttribute('data-check-icon', '');
+            check.textContent = 'check_circle';
+            btn.appendChild(check);
+          }
+        } else {
+          btn.className = 'inline-flex items-center gap-2.5 min-h-[48px] px-4 py-3 rounded-lg bg-surface-container text-on-surface border border-outline-variant shadow-[0_4px_20px_-2px_rgba(11,28,48,0.06)] hover:bg-surface-container-low transition-colors duration-state-change ease-state-change cursor-pointer';
+          if (leadIcon) {
+            leadIcon.classList.remove('text-primary');
+            leadIcon.classList.add('text-on-surface-variant');
+          }
+          if (existingCheck) {
+            existingCheck.remove();
+          }
+        }
+      });
+    });
+  </script>
+
+
+</body></html>
